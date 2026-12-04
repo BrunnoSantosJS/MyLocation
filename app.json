@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "mylocation",
+    "slug": "snack-f3532b18-26dc-4d67-99b7-3b33fe783d48",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "O MyLocation é um aplicativo desenvolvido em React Native que utiliza a biblioteca Expo Location para acessar a geolocalização do dispositivo. O aplicativo possui três telas, com navegação implementada pelo React Navigation. O usuário pode capturar suas coordenadas, atribuir um nome ao lugar visitado, consultar seu histórico e excluir registros. O gerenciamento dos dados é realizado utilizando o hook useState."
+  }
+}
