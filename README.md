@@ -1,11 +1,43 @@
-# Sample Snack app
+# MyLocation
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+## Sobre o projeto
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+Aplicativo desenvolvido em React Native como atividade prática da disciplina de Desenvolvimento Mobile, ministrada pelo professor Dionésio.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+O MyLocation permite obter a localização atual do dispositivo e registrar lugares visitados.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## Tecnologias utilizadas
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+- JavaScript
+- React Native
+- Expo Snack
+- Expo Location (expo-location)
+- React Navigation
+
+## Funcionalidades
+
+- Captura da latitude e longitude.
+- Solicitação de permissão de localização e tratamento de permissão negada.
+- Cadastro de lugares visitados.
+- Consulta e exclusão de registros.
+- Navegação entre três telas.
+
+## Telas do aplicativo
+
+1. **Início:** menu principal.
+2. **Localização:** captura das coordenadas e cadastro de lugares.
+3. **Histórico:** visualização e exclusão dos registros.
+
+## Armazenamento
+
+Os registros são mantidos em memória utilizando o hook `useState` e são perdidos ao reiniciar completamente o aplicativo.
+
+## Como executar
+
+Acesse o link abaixo para executar o projeto no navegador ou utilize o Expo Go no celular por meio do QR Code disponibilizado pelo Expo Snack.
+
+O aplicativo foi testado no computador e no celular.
+
+## Link do projeto
+
+[Executar MyLocation no Expo Snack](https://snack.expo.dev/@brunnosantos/mylocation)
